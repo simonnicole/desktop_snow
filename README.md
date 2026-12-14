@@ -1,6 +1,6 @@
 # Desktop Snow
 
-I'm working in lab but all I want to do is ski! So I brought a bit of the slopes to my laptop.
+I'm working in lab but all I want to do is ski! So I brought a bit of snow to my laptop.
 
 A little Mac menu bar app. Snow falls on your Mac's dock and piles up. When it gets too deep, a little black snowplow drives along the Dock and pushes the snow off the end.
 
