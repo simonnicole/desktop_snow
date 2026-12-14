@@ -4,7 +4,7 @@ I'm working in lab but all I want to do is ski! So I brought a bit of snow to my
 
 A little Mac menu bar app. Snow falls on your Mac's dock and piles up. When it gets too deep, a little black snowplow drives along the Dock and pushes the snow off the end.
 
-The snow sits in a see-through layer that never blocks your clicks.
+The snow sits in an opaque layer but never blocks your clicks.
 
 ## Build and run
 
