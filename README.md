@@ -1,6 +1,8 @@
 # Desktop Snow
 
-A little Mac menu bar app. Snow drifts down your screen and piles up on the Dock in soft, heavy mounds. When it gets too deep, a little black snowplow drives along the Dock and pushes the snow off the end.
+I'm working in lab but all I want to do is ski! So I brought a bit of the slopes to my laptop.
+
+A little Mac menu bar app. Snow falls on your Mac's dock and piles up. When it gets too deep, a little black snowplow drives along the Dock and pushes the snow off the end.
 
 The snow sits in a see-through layer that never blocks your clicks.
 
