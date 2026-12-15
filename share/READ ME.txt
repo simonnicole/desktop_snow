@@ -1,0 +1,30 @@
+DESKTOP SNOW
+Snow falls on your screen and piles up on your Dock. When it gets deep,
+a little black snowplow comes and clears it. Needs macOS 13 (Ventura) or newer.
+
+INSTALL
+1. Double-click the zip you received (if it didn't unzip by itself).
+2. Drag "Desktop Snow" into your Applications folder.
+3. Double-click Desktop Snow in Applications.
+
+THE SECURITY WARNING (this is expected)
+Your Mac will say it can't check the app for malware, because it comes
+from a friend and not from the App Store. To open it anyway:
+  a. Click "Done" (not "Move to Trash").
+  b. Open System Settings > Privacy & Security.
+  c. Scroll down to the message about Desktop Snow and click "Open Anyway".
+  d. Enter your Mac password, then click "Open Anyway" once more.
+You only need to do this once.
+
+USING IT
+Look for the snowflake icon at the top right of your screen, in the menu bar.
+Click it to change the snowfall, send the plow, hide the snow or quit.
+If you can't see the snowflake (on MacBooks it can hide behind the camera
+notch), double-click Desktop Snow in Applications again and the menu pops up
+next to your pointer.
+
+Tip: choose "Fit Snow to Dock Icons..." in the menu and allow Desktop Snow
+under System Settings > Privacy & Security > Accessibility. Then the snow
+sits exactly on your Dock. If it's a little off, use "Fine-Tune Snow Position".
+
+The snow never blocks your clicks, so you can use your Mac as usual.
